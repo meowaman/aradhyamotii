@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#b7d2eb">
+  <meta name="description" content="A little something for Aradhya.">
+  <title>Aradhya Motii🙈</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="sky-background" aria-hidden="true">
+    <div class="sun-glow"></div>
+    <div class="cloud cloud-one"></div>
+    <div class="cloud cloud-two"></div>
+    <div class="cloud cloud-three"></div>
+    <div class="cloud cloud-four"></div>
+    <div class="cloud cloud-five"></div>
+  </div>
+
+  <main id="experience">
+    <!-- 1. Opening screen -->
+    <section class="scene active" id="opening" aria-label="Opening screen">
+      <div class="scene-content opening-content">
+        <button class="glass-button primary-button" id="openButton">Open</button>
+        <div class="prompt-under-button">
+          <span class="arrow-up" aria-hidden="true">↑</span>
+          <p>click this button to start dumbo</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Slow movie-credits introduction -->
+    <section class="scene credits-scene" id="introCredits" aria-label="Opening credits" aria-hidden="true">
+      <div class="credits-window">
+        <div class="credits-roll" id="introRoll">
+          <p>Hi gng</p>
+          <p>I know u hate me</p>
+          <p>But still</p>
+          <p>You have to</p>
+          <p>Watch this</p>
+          <p>Bauni</p>
+          <p class="emoji-line">😛</p>
+          <img class="credits-image" id="creditsImage" src="assets/your-image.png" alt="" hidden>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Continue screen -->
+    <section class="scene" id="continueOne" aria-label="Continue">
+      <div class="scene-content">
+        <button class="glass-button primary-button" id="continueOneButton">Continue</button>
+        <div class="prompt-under-button">
+          <span class="arrow-up" aria-hidden="true">↑</span>
+          <p>Click this button to continue dumbo</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Sher credits -->
+    <section class="scene credits-scene" id="sherCredits" aria-label="Sher credits" aria-hidden="true">
+      <div class="credits-window">
+        <div class="credits-roll sher-roll" id="sherRoll">
+          <p>Tumhe kya lagta hai</p>
+          <p>Bauni</p>
+          <p>Sher Kabhi SORRY Bolega</p>
+          <p class="emoji-line">🙀🙈</p>
+          <p class="emoji-line">😹🫸</p>
+          <p>Never</p>
+          <p>Ever</p>
+          <p>Dispossible</p>
+          <p class="emoji-line">😛</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. The exception -->
+    <section class="scene" id="exception" aria-label="One exception">
+      <div class="scene-content exception-content">
+        <h1>Tumhare liye bol deta hu😔</h1>
+        <button class="glass-button dots-button" id="videoStartButton" aria-label="Continue">....</button>
+        <div class="prompt-under-button exception-prompt">
+          <span class="arrow-up" aria-hidden="true">↑</span>
+          <p>Click this button to continue dumbo</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. User's apology video -->
+    <section class="scene video-scene" id="videoScene" aria-label="Video">
+      <video id="apologyVideo" class="apology-video" playsinline preload="auto">
+        <source src="assets/apology-video.mp4" type="video/mp4">
+        Your browser does not support embedded video.
+      </video>
+      <div class="video-fallback" id="videoFallback" hidden>
+        <p>Tap to play the video</p>
+        <button class="glass-button primary-button" id="retryVideoButton">Play video</button>
+      </div>
+    </section>
+
+    <!-- 7. Scratch card -->
+    <section class="scene" id="scratchScene" aria-label="Scratch card">
+      <div class="scene-content scratch-content">
+        <div class="scratch-card" id="scratchCard">
+          <div class="scratch-message">
+            <p class="sorry-line">I'm sorry, Aradhya.</p>
+            <p class="meaning-line">And I mean it.</p>
+          </div>
+          <canvas id="scratchCanvas" aria-label="Scratch here to reveal the message"></canvas>
+        </div>
+        <p class="scratch-hint" id="scratchHint">Scratch to reveal</p>
+        <button class="glass-button primary-button after-scratch-button" id="toLetterButton" hidden>Continue</button>
+      </div>
+    </section>
+
+    <!-- 8. Lined-paper letter -->
+    <section class="scene letter-scene" id="letterScene" aria-label="Letter">
+      <div class="letter-paper">
+        <div class="letter-copy" id="letterCopy" aria-live="polite"></div>
+      </div>
+      <div class="letter-controls">
+        <button class="text-button" id="skipTypingButton">Skip animation</button>
+        <button class="glass-button primary-button" id="letterContinueButton" hidden>Continue</button>
+      </div>
+    </section>
+
+    <!-- 9. Final question -->
+    <section class="scene" id="finalScene" aria-label="Final question">
+      <div class="scene-content final-content">
+        <h1>Did you forgive me?🥺</h1>
+        <div class="final-buttons" id="finalButtons">
+          <button class="glass-button final-choice" id="yesButton">Yes</button>
+          <button class="glass-button final-choice no-button" id="noButton">No</button>
+        </div>
+      </div>
+    </section>
+
+ <section class="scene" id="thankYouScene" aria-label="Final message">
+  <div class="scene-content thank-you-content">
+    <h1>Bhai damn sachme maaf kardiyayayay Aw</h1>
+    <p class="thank-you-message">
+      I'll not repeat that again pacca🙈
+    </p>
+  </div>
+</section>
+    
+    </p>
+  </div>
+</section>
+  </main>
+</body>
+</html>
